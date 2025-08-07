@@ -1,0 +1,19 @@
+// Source code is decompiled from a .class file using FernFlower decompiler.
+import java.util.Scanner;
+
+public class Gihu {
+   private Scanner sc;
+
+   public Gihu() {
+   }
+
+   public static void main(String[] var0) {
+      Gihu var1 = new Gihu();
+      var1.init();
+   }
+
+   public void init() {
+      this.sc = new Scanner(System.in);
+      System.out.println("Coloca un umero porfa");
+   }
+}
